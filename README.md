@@ -28,7 +28,6 @@ The project uses the Telco Customer Churn dataset, containing **7,043 customer r
 - Scikit-learn
 - XGBoost
 - SHAP
-- Google Colab
 
 ---
 
