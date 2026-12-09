@@ -1,47 +1,106 @@
-## Project Overview
-This project predicts customer churn using machine learning techniques.  
-The goal is to identify customers who are likely to leave the company and provide useful business recommendations to reduce churn.
+# 📊 Customer Churn Analysis and Prediction System
 
-## Dataset
-The project uses the Telco Customer Churn dataset, which includes customer information such as tenure, contract type, internet service, payment method, monthly charges, and churn status.
+## 📌 Project Overview
 
-## Tools & Libraries
+An end-to-end Machine Learning project designed to predict customer churn in the telecommunications industry.
+
+The system analyzes customer behavior, identifies potential churners, explains prediction results using Explainable AI (SHAP), and generates actionable recommendations to support customer retention strategies.
+
+---
+
+## 📂 Dataset
+
+The project uses the Telco Customer Churn dataset, containing **7,043 customer records** and **21 features**, including:
+
+- Customer demographics
+- Contract and subscription information
+- Internet and phone services
+- Billing and payment details
+- Customer churn status
+
+---
+
+## 🛠️ Technologies & Libraries
+
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Pandas & NumPy
+- Matplotlib & Seaborn
 - Scikit-learn
 - XGBoost
 - SHAP
+- Google Colab
 
-## Project Steps
-1. Data loading and exploration
+---
+
+## 🔄 Project Workflow
+
+1. Data Loading and Exploration
 2. Exploratory Data Analysis (EDA)
-3. Data preprocessing and encoding
-4. Feature engineering
-5. Model training and evaluation
-6. Model comparison
-7. Explainable AI using SHAP
-8. Smart churn risk alerts
-9. Next Best Action recommendation system
+3. Data Cleaning and Preprocessing
+4. Feature Engineering and Selection
+5. Machine Learning Model Development
+6. Model Evaluation and Comparison
+7. Class Imbalance Handling
+8. Decision Threshold Optimization
+9. Explainable AI using SHAP
+10. Smart Churn Alerts
+11. Next Best Action Recommendation System
 
-## Models Used
+---
+
+## 🤖 Machine Learning Models
+
 - Logistic Regression
 - Balanced Logistic Regression
 - Random Forest
 - XGBoost
 
-## Key Features
-- Handled imbalanced data
-- Compared multiple machine learning models
-- Used ROC-AUC, Recall, Precision, and F1-score for evaluation
-- Applied SHAP for model explainability
-- Built customer risk alerts
-- Suggested next best actions for high-risk customers
+---
 
-## Main Outcome
-The project helps identify customers with high churn risk and provides recommendations such as contract upgrades, discounts, technical support, and personalized offers.
+## 📈 Final Model Performance
 
-## Author
-Nour Hailat
+**Selected Model: XGBoost**
+
+| Metric | Score |
+|:---|:---:|
+| Accuracy | 75.5% |
+| Precision | 52.9% |
+| Recall | 74.1% |
+| F1-score | 61.5% |
+| ROC-AUC | 0.834 |
+
+---
+
+## ✨ Key Features
+
+### 1. Customer Churn Prediction
+Identifies customers with a high probability of leaving the company.
+
+### 2. Feature Engineering
+Creates meaningful features to improve predictive performance.
+
+### 3. Explainable AI (SHAP)
+Uses SHAP to understand global feature importance and individual model predictions.
+
+### 4. Smart Churn Alert System
+Flags customers at risk using a prediction probability threshold of **0.30**.
+
+### 5. Next Best Action Recommendation System
+Suggests targeted retention actions based on customer characteristics and churn risk.
+
+---
+
+## 💡 Business Value
+
+The system transforms machine learning predictions into actionable business insights by helping telecom companies:
+
+- Identify high-risk customers early.
+- Understand the main factors influencing customer churn.
+- Prioritize customer retention efforts.
+- Recommend targeted offers and service improvements.
+
+---
+
+## 👩‍💻 Author
+
+**Nour Hailat**
